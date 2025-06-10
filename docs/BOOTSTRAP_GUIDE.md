@@ -31,7 +31,7 @@ The bootstrap pipeline provides an automated way to:
 
 ## Usage Instructions
 
-### Step 1: Prepare the Bootstrap Pipeline
+### Step 1: Prepare the Bootstrap Pipeline (Already in place - skip this)
 
 1. Navigate to your exemplar repository in Azure DevOps
 2. Go to **Pipelines** → **Create Pipeline**
