@@ -45,10 +45,10 @@ The bootstrap pipeline provides an automated way to:
 Before running the pipeline, collect the following information:
 
 #### Required Parameters
-- **Terraform Reference Code**: 3-letter code for your project (e.g., "ABC")
+- **Terraform Reference Code**: Terraform code for your project (e.g., "ABC", "AI", "COMPASS")
 - **Target Organization**: Azure DevOps organization name (defaults to "ebrd")
 - **Target Project**: Azure DevOps project name
-- **Target Repository**: Name for the new repository
+- **Target Repository**: Name for the new repository (default to "terraform")
 - **Dev Subscription ID**: Azure subscription ID for development
 - **Virtual Network ID**: Full resource ID of the virtual network
 - **Service Connection Dev**: Name of the Azure service connection for dev
